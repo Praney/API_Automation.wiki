@@ -68,4 +68,5 @@ Report - pytest-html
 5. HTML Report is generated in the same project after running start.sh.
 
 **HTML Report**
+
 HTML report contains all the test cases which are passed and failed . All the test cases contains the key value pair where the above test cases are not running . You can check the sample report in the same repo. 
