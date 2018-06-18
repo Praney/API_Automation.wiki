@@ -69,4 +69,4 @@ Report - pytest-html
 
 **HTML Report**
 
-HTML report contains all the test cases which are passed and failed . All the test cases contains the key value pair where the above test cases are not running . You can check the sample report in the same repo. 
+HTML report contains all the test cases with their status . All the test cases contains the key value pair where the above test cases are not running . You can check the sample report in the same repo. 
