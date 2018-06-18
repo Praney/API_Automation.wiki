@@ -28,7 +28,7 @@ Following are the test cases that are implemented in the automation script:
 * Subtraction Of Two Positive Integers
 * Subtraction Of Two Negative Integers
 * Subtraction Of Positve And Negative Integer
-* test_SubtractionOfPositiveNumberAndZero
+* Subtraction Of Positive Number And Zero
 
 3. **Multiply**
 * Multiplication Of Two Positive Integers
