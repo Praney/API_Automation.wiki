@@ -59,7 +59,7 @@ Report - pytest-html
 **Pre requisites:** Test System should have python 2.7+ on it
 
 **Steps to run automation script -**
-1. Go to Automation Project https://github.com/Praney/Runtastic
+1. Go to Automation Project https://github.com/Praney/API_Automation
 2. Clone it
 3. cd projectname/
 4. pip install -r requirements.txt
